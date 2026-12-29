@@ -119,3 +119,14 @@ target_link_libraries(serial_byte_transport_integration_test
   PRIVATE SerialByteTransport
   PRIVATE gtest
 )
+
+##############################################################################
+##############################     License     ###############################
+##############################################################################
+
+# Clause 2 of BSD-3-Clause requires a binary redistribution to reproduce the
+# notice, so the license has to travel with whatever `cmake --install` produces.
+include(GNUInstallDirs)
+install(FILES ${CMAKE_CURRENT_SOURCE_DIR}/LICENSE
+    DESTINATION ${CMAKE_INSTALL_DOCDIR}
+)
