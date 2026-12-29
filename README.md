@@ -121,3 +121,7 @@ if (parsed.ok()) {
 - `test/serial_byte_transport_integration_test.cpp` — spawns a `socat` PTY pair and verifies real `read()`/`write()` round-trips (bulk and small payloads).
 
 The integration test requires `socat` at runtime.
+
+## License
+
+This repository is released under the BSD 3-Clause License (SPDX: `BSD-3-Clause`). The full terms are in [`LICENSE`](./LICENSE).
